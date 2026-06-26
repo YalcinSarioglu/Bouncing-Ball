@@ -1,0 +1,13 @@
+# Build artifacts
+build/
+compile_commands.json
+
+# IDE / Editor folders
+.cache/
+.vscode/
+.idea/
+
+# Object files and executables (
+*.o
+*.out
+*.exe
